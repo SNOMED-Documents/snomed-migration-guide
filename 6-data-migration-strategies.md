@@ -1,6 +1,18 @@
 # Data Migration Strategies
 
+This chapter is about **looking back**: what happens to the clinical records that already exist. How much effort to invest in historical data is a strategic decision, described as three levels in [Looking Forward and Looking Back](4.1-looking-forward-and-looking-back.md#looking-back-how-much-to-invest-in-historical-data). The strategies below are the ways each level is carried out.
+
 Most real migrations use a combination of strategies, applied to different data types based on their clinical value and the effort required to convert them.
+
+## From level to strategy
+
+| Level for historical data | Strategies typically used |
+| --- | --- |
+| **Level 1 - Prospective only** | [Strategic archiving](#strategic-archiving), or keeping the legacy system available read-only. No coded historical data is converted. |
+| **Level 2 - Partial migration** | [Full FHIR conversion](#full-fhir-conversion) of the data that can be mapped safely - for local catalogues, often the most frequently used codes first - with the rest archived or kept read-only, or made available through [API integration](#api-integration-fhir-facade). |
+| **Level 3 - Full migration** | [Full FHIR conversion](#full-fhir-conversion) with a complete mapping, review and revision process, and [three-tier validation](8-testing-and-verification.md). |
+
+The [hybrid approach](#hybrid-approach) applies different levels to different data types and periods.
 
 ## Full FHIR conversion
 
@@ -32,7 +44,7 @@ Data is moved to long-term storage - searchable and accessible but not in live c
 
 ## Hybrid approach
 
-Most real-world migrations combine all three strategies, applied by data type and age. A representative hybrid:
+Most real-world migrations combine all three strategies, applied by data type and age - in effect, choosing a different looking-back level for each. A representative hybrid:
 
 | Data type | Recent (0–5 years) | Historical (5–15 years) | Older |
 |---|---|---|---|
@@ -53,4 +65,4 @@ The hybrid approach typically reduces total cost by 30–50% compared to univers
 
 **Validate at all three tiers.** Automated validation catches technical errors. Standards validation catches FHIR conformance failures and SNOMED CT semantic errors. Clinical validation catches medical-appropriateness issues and context loss. Skipping any tier leaves a category of error undetected.
 
-**Plan for ongoing change.** SNOMED CT releases twice yearly. FHIR standards evolve. Implementation guides update. Regulatory requirements change. Migration is not finished at go-live. Mature organisations have formal governance processes for each terminology update cycle, applied throughout the operational life of the system.
+**Plan for ongoing change.** The SNOMED CT International Edition is released every month, and national extensions may follow their own cycle, often twice a year. FHIR standards evolve. Implementation guides update. Regulatory requirements change. Migration is not finished at go-live. Mature organisations have formal governance processes for each terminology update cycle, applied throughout the operational life of the system.

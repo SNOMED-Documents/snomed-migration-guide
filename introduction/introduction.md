@@ -29,10 +29,11 @@ This guide covers the full arc of a SNOMED CT migration and is structured in fiv
 * [Why Migrate to SNOMED CT](../1-why-migrate-to-snomed-ct.md) sets out the eight strategic objectives a migration can support, and why a contained first phase is usually the most realistic starting point.
 * [The Architectural Context](../foundations/2-the-architectural-context.md) describes the standards and infrastructure - FHIR, openEHR, HL7 V2, terminology servers, and more - that a migration plan must account for.
 
-**Strategic Decisions** covers the two decisions that shape every migration, independent of its size or timeline.
+**Strategic Decisions** covers the decisions that shape every migration, independent of its size or timeline.
 
 * [Terminology Strategy](../3-terminology-strategy.md) explains the reference-to-primary spectrum and the decision of how directly clinicians will engage with SNOMED CT.
 * [System and Data Migration](../4-system-and-data-migration.md) distinguishes changes to the underlying data from changes to the systems clinicians use, and why conflating the two creates avoidable failure.
+* [Looking Forward and Looking Back](../4.1-looking-forward-and-looking-back.md) frames migration as two relatively independent processes - preparing the system for SNOMED CT from now on, and deciding how much to invest in historical data - with three levels for the historical side.
 
 **Planning and Execution** turns those decisions into a plan and carries it out.
 
