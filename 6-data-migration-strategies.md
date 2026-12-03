@@ -65,4 +65,4 @@ The hybrid approach typically reduces total cost by 30–50% compared to univers
 
 **Validate at all three tiers.** Automated validation catches technical errors. Standards validation catches FHIR conformance failures and SNOMED CT semantic errors. Clinical validation catches medical-appropriateness issues and context loss. Skipping any tier leaves a category of error undetected.
 
-**Plan for ongoing change.** SNOMED CT releases twice yearly. FHIR standards evolve. Implementation guides update. Regulatory requirements change. Migration is not finished at go-live. Mature organisations have formal governance processes for each terminology update cycle, applied throughout the operational life of the system.
+**Plan for ongoing change.** The SNOMED CT International Edition is released every month, and national extensions may follow their own cycle, often twice a year. FHIR standards evolve. Implementation guides update. Regulatory requirements change. Migration is not finished at go-live. Mature organisations have formal governance processes for each terminology update cycle, applied throughout the operational life of the system.

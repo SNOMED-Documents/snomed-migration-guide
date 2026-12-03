@@ -31,7 +31,7 @@ Reference terminology enables SNOMED CT-coded exchange, standards-based interope
 
 Where a local catalogue stays in operational use and is mapped to SNOMED CT, the same map can code both new and historical records. SNOMED CT is then used mainly for secondary use and decision support - see [A special case: a local catalogue that stays in use](4.1-looking-forward-and-looking-back.md#a-special-case-a-local-catalogue-that-stays-in-use).
 
-Reference terminology also requires ongoing maintenance. Maps age - SNOMED CT releases every month, legacy code systems evolve independently, and value sets added after the map was authored are not covered. Map governance is as important as map creation.
+Reference terminology also requires ongoing maintenance. Maps age - the SNOMED CT International Edition is released every month (national extensions may follow their own cycle, often twice a year), legacy code systems evolve independently, and value sets added after the map was authored are not covered. Map governance is as important as map creation.
 
 ## How SNOMED CT operates as a primary terminology
 

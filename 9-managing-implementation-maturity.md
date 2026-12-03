@@ -1,10 +1,10 @@
 # Managing SNOMED CT Implementation Maturity
 
-SNOMED CT implementation is not a one-time project. SNOMED CT releases twice yearly. Clinical workflows change. New systems are added that need SNOMED CT access. Organisational ambition typically grows as clinical confidence builds. Mature implementations have ongoing processes to support this continuous development.
+SNOMED CT implementation is not a one-time project. The SNOMED CT International Edition is released every month, and national extensions may follow their own cycle, often twice a year. Clinical workflows change. New systems are added that need SNOMED CT access. Organisational ambition typically grows as clinical confidence builds. Mature implementations have ongoing processes to support this continuous development.
 
 **Ongoing processes in mature implementations include:**
 
-Release management: impact assessment before each biannual release, testing in a staging environment, staged deployment, rollback capability, and notification to clinical teams of any changes affecting their workflows.
+Release management: impact assessment before each SNOMED CT release the organisation adopts, testing in a staging environment, staged deployment, rollback capability, and notification to clinical teams of any changes affecting their workflows.
 
 Value-set and subset governance: regular review of locally-authored value sets and subsets against current SNOMED CT content, with a process for updating them when relevant concepts are added, inactivated, or re-organised.
 
