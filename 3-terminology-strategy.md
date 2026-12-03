@@ -29,6 +29,8 @@ Four further reference-terminology patterns apply in specific contexts:
 
 Reference terminology enables SNOMED CT-coded exchange, standards-based interoperability, analytics, and decision support without requiring clinicians to change how they work. The limitation is that coding granularity is constrained by the map: clinicians cannot record a more specific SNOMED CT concept than the map provides, and mapping errors produce silent coding errors in clinical data.
 
+Where a local catalogue stays in operational use and is mapped to SNOMED CT, the same map can code both new and historical records. SNOMED CT is then used mainly for secondary use and decision support - see [A special case: a local catalogue that stays in use](4.1-looking-forward-and-looking-back.md#a-special-case-a-local-catalogue-that-stays-in-use).
+
 Reference terminology also requires ongoing maintenance. Maps age - SNOMED CT releases every month, legacy code systems evolve independently, and value sets added after the map was authored are not covered. Map governance is as important as map creation.
 
 ## How SNOMED CT operates as a primary terminology

@@ -8,6 +8,8 @@
 | Primary terminology | SNOMED CT used directly at the point of data entry; clinicians search and select concepts |
 | Interface terminology binding | Pre-built map between clinician-facing terms and SNOMED CT concepts, embedded in the clinical system as a configuration table or FHIR ValueSet |
 | Batch mapping | Bulk conversion of historical records from legacy codes to SNOMED CT |
+| Looking forward | Preparing the system to work properly with SNOMED CT from now on: terminology storage, search and selection, data storage, and maps |
+| Looking back | Deciding how much effort to invest in historical data: Level 1 (prospective only), Level 2 (partial migration) or Level 3 (full migration) |
 | Terminology server | Centralised infrastructure providing SNOMED CT lookup, value-set expansion, code validation, and cross-map translation |
 | FHIR | Fast Healthcare Interoperability Resources - the dominant modern interoperability standard for clinical data exchange |
 | openEHR | Open specification for clinical health record information models based on Archetypes and Templates |
@@ -35,6 +37,14 @@
 | API integration (facade) | Important historical data, occasional access | Medium | Medium to high |
 | Strategic archiving | Low-clinical-value data, compliance retention | Low | Very low |
 | Hybrid | Most real-world migrations | Medium–high | Medium |
+
+## Historical data levels
+
+| Level | Historical coded data | Typical strategies |
+|---|---|---|
+| Level 1 - Prospective only | Not migrated; read-only access; SNOMED CT for new records | Strategic archiving, legacy system read-only |
+| Level 2 - Partial migration | Mapped where safe, accepting some loss of detail; most frequently used local codes first | Full conversion of mapped data, plus archiving or API integration for the rest |
+| Level 3 - Full migration | Full mapping, review and revision | Full FHIR conversion with three-tier validation |
 
 ---
 

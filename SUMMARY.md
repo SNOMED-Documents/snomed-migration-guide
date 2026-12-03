@@ -15,6 +15,7 @@
 
 * [Terminology Strategy](3-terminology-strategy.md)
 * [System and Data Migration](4-system-and-data-migration.md)
+* [Looking Forward and Looking Back](4.1-looking-forward-and-looking-back.md)
 
 ## Planning and Execution
 

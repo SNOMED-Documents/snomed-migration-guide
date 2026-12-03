@@ -8,6 +8,13 @@ The second decision that shapes every migration is what the migration is actuall
 
 Every real migration involves some of both. Getting the balance between them named explicitly - rather than leaving it as a shared assumption - is one of the most consequential planning steps.
 
+Data migration itself has two parts that are worth separating:
+
+* **New records** - making sure that information captured from go-live onwards is stored with SNOMED CT codes, in data structures that can hold them.
+* **Historical records** - deciding whether, and how far, existing records are converted to SNOMED CT.
+
+System migration and new records together make up **looking forward**: preparing the system to work properly with SNOMED CT from now on. Historical records are **looking back**. The two can be planned as relatively independent processes, each with its own level of ambition - see [Looking Forward and Looking Back](4.1-looking-forward-and-looking-back.md).
+
 ## The four patterns
 
 The simplest way to understand the landscape is as a two-by-two:
@@ -34,6 +41,8 @@ A minimum viable migration delivers regulatory conformance and standards-based d
 **What it involves.** A terminology server or equivalent mapping infrastructure is established. Each legacy code used in the organisation is mapped to a SNOMED CT concept via a pre-built mapping table. Every record leaving the system for national exchange or partner connectivity is SNOMED CT-coded and (where required) FHIR-conformant. The existing EHR, its interfaces, and all clinical workflows are unchanged.
 
 **What it delivers.** Regulatory conformance. Standards-based data exchange. A working SNOMED CT layer that can be extended in subsequent phases. No clinical disruption on go-live.
+
+**What it leaves open.** A minimum viable migration is mainly a looking-forward decision. How much historical data is converted is a separate looking-back decision, and can be set at any of the three levels described in [Looking Forward and Looking Back](4.1-looking-forward-and-looking-back.md#looking-back-how-much-to-invest-in-historical-data).
 
 **What it does not deliver.** Clinical granularity beyond what the map provides. Decision support driven by SNOMED CT semantic relationships. Primary-terminology workflows. Data quality that benefits from clinician engagement with SNOMED CT concepts.
 
