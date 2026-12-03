@@ -52,4 +52,6 @@ V2 carries SNOMED CT natively in its CWE (Coded with Exceptions) and CE (Coded E
 
 Real organisations typically run combinations of these alongside FHIR and V2. SNOMED CT is the shared terminology layer that gives coherent clinical meaning across all of them - the concept for *myocardial infarction* is the same concept whether it arrives in a FHIR `Condition`, an openEHR-persisted Archetype, a V2 message, or a DICOM structured report, which is precisely what allows a migration to treat these as one clinical record rather than as separate, unreconciled systems.
 
+<figure><img src="../.gitbook/assets/architectural-context.png" alt="FHIR, openEHR, HL7 V2, HL7 CDA, DICOM and OMOP CDM all draw on SNOMED CT as a shared terminology layer, supported by a terminology server or mapping tables"><figcaption><p>SNOMED CT as the shared terminology layer across architectures</p></figcaption></figure>
+
 For guidance on terminology servers and on running SNOMED CT without one, see [Terminology Infrastructure](2.1-terminology-infrastructure.md).

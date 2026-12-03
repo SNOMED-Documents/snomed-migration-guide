@@ -34,6 +34,8 @@ Each cell describes a genuinely different project with different costs, timeline
 
 **Phased hybrid** - the standard pattern for large regional and national programmes. Data migration first (establishing the SNOMED CT layer with minimal clinical disruption), then progressive system modernisation at a pace that clinical teams can absorb.
 
+<figure><img src=".gitbook/assets/system-and-data-migration-patterns.png" alt="A two-by-two grid of system changes against data changes: UI refresh only, full modernisation, status quo and behind-the-scenes migration, with partial system migration straddling behind-the-scenes and full modernisation, and the phased hybrid path from status quo through behind-the-scenes to full modernisation"><figcaption><p>The four patterns, with partial system migration and the phased hybrid path</p></figcaption></figure>
+
 ## Minimum viable migration
 
 A minimum viable migration delivers regulatory conformance and standards-based data exchange with no clinical workflow disruption, on the shortest timeline and lowest budget possible. This is the behind-the-scenes pattern, executed with discipline.
