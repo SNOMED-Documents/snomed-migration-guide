@@ -6,6 +6,6 @@ The following example case studies illustrate the range of approaches organisati
 * [Central Regional Health Board](central-regional-health-board.md) - Reference terminology at scale
 * [Northern Federation of Family Practices](northern-federation-of-family-practices.md) - Primary terminology in primary care
 * [Meridian Regional Medical Centre](meridian-regional-medical-centre.md) - Greenfield, full modernisation
-* [St Aidan's General Hospital](st-aidans-general-hospital.md) - Partial system migration, full data conversion
+* [St Aidan's General Hospital](st-aidans-general-hospital.md) - Targeted system migration, full data conversion
 * [Kimberley Primary Care Group](kimberley-primary-care-group.md) - Minimum viable migration
 * [Coastal Regional Health Authority](coastal-regional-health-authority.md) - Multi-year phased programme
