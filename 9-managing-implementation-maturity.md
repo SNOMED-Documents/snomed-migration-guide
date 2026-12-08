@@ -19,3 +19,10 @@ SNOMED International's Implementation Maturity Framework provides a structured s
 Completing the assessment at the start of a migration establishes a baseline. Returning to it at significant milestones - after data migration is complete, after enabling FHIR exchange, after extending to a new clinical domain - gives a structured view of progress and identifies where the next investment will have the highest impact.
 
 The framework is most valuable as a continuous planning and improvement tool rather than a one-time starting-point assessment. An organisation in the early stages of a migration can use it to focus on the performance areas most relevant to that stage. An organisation three years into a mature implementation can use it to identify where the next phase of development should concentrate.
+
+
+
+
+
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&entry.1767247133=Migration+Guide&entry.670899847=Managing%20SNOMED%20CT%20Implementation%20Maturity" class="button primary">Provide Feedback</a>

@@ -28,3 +28,10 @@ Verification closes the loop between the original business case and the delivere
 * Data exchange success rate: percentage of exchanges with partner organisations completing without semantic mismatch errors.
 * SNOMED CT coverage on the problem list: percentage of entries carrying a SNOMED CT concept vs. free-text only or local code only.
 * Semantic search coverage: percentage of clinical search queries returning SNOMED CT-coded results.
+
+
+
+
+
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&entry.1767247133=Migration+Guide&entry.670899847=Testing%20and%20Verification" class="button primary">Provide Feedback</a>

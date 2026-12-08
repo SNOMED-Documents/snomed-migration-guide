@@ -53,3 +53,10 @@ Real organisations typically run combinations of these alongside FHIR and V2. SN
 <figure><img src="../.gitbook/assets/architectural-context.png" alt="FHIR, openEHR, HL7 V2, HL7 CDA, DICOM and OMOP CDM all draw on SNOMED CT as a shared terminology layer, supported by a terminology server or mapping tables"><figcaption><p>SNOMED CT as the shared terminology layer across the architectures described on this page. Each standard carries SNOMED CT in its own way - a FHIR CodeableConcept with the system http://snomed.info/sct, term bindings in openEHR archetypes, a V2 CWE field with the code system SCT, coded entries in CDA documents, DICOM structured reports with the coding scheme SCT, and OMOP's standard vocabulary for conditions - but the concept is the same in all of them. A terminology server or mapping tables (see Terminology Infrastructure) provide the lookup, value set expansion, code validation and translation from legacy codes that each of them relies on.</p></figcaption></figure>
 
 For guidance on terminology servers and on running SNOMED CT without one, see [Terminology Infrastructure](2.1-terminology-infrastructure.md).
+
+
+
+
+
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&entry.1767247133=Migration+Guide&entry.670899847=The%20Architectural%20Context" class="button primary">Provide Feedback</a>

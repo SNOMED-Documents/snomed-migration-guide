@@ -59,3 +59,10 @@ Four migration timing patterns suit different organisations.
 **Extended team roles depending on scope.** DevOps engineer (automated testing, staged deployment). Data quality analyst (quality assessment, post-migration monitoring). Change management specialist (training, communication, adoption). Cloud architect (cloud deployment and scalability, where applicable). AI/ML specialist (where AI capabilities are a migration objective).
 
 **Key tools.** A FHIR server (EHR Datastore). A terminology server with SNOMED CT. A FHIR validator. A mapping tool. An automated testing framework. A CI/CD pipeline for staged deployment.
+
+
+
+
+
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&entry.1767247133=Migration+Guide&entry.670899847=Planning%20a%20Migration" class="button primary">Provide Feedback</a>

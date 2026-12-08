@@ -57,3 +57,10 @@ Two questions do most of the work in placing a migration on the system-data spec
 **What is the executive sponsor expecting?** A visible, clinically-transformative change to SNOMED CT requires system-migration elements. Data migration alone will not meet that expectation, however technically successful it is. Standards compliance without disrupting operations is precisely what the behind-the-scenes pattern delivers.
 
 The remaining factors that shape this decision - clinical team readiness, the precise data in scope, and budget and timeline constraints - are covered as part of the five planning dimensions in [Planning a Migration](5-planning-a-migration.md).
+
+
+
+
+
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&entry.1767247133=Migration+Guide&entry.670899847=System%20and%20Data%20Migration" class="button primary">Provide Feedback</a>

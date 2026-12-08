@@ -18,3 +18,10 @@ SNOMED CT migration is not an end in itself. The outcomes that drive organisatio
 Successful migrations do not typically begin with all eight objectives in scope simultaneously. A contained, clinically-meaningful first phase - migrating a single high-value data type such as allergies, where the clinical benefit is concrete and the scope is manageable - builds the evidence base, the team competence, and the organisational confidence needed for subsequent phases.
 
 The case studies in the Case Studies section illustrate a range of approaches, from minimum-viable regulatory-compliance migrations to multi-year programmes covering entire health authorities.
+
+
+
+
+
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&entry.1767247133=Migration+Guide&entry.670899847=Why%20Migrate%20to%20SNOMED%20CT" class="button primary">Provide Feedback</a>

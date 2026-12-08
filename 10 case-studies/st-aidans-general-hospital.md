@@ -13,3 +13,10 @@
 **Lessons.** The decision about which workflows to move to primary terminology - and which to leave at reference - required genuine clinical input. An early proposal to include prescribing in the primary-terminology set was rejected by senior clinicians; retaining the familiar prescribing interface and adding SNOMED CT in the background was sufficient for that workflow. Clinical ownership of the scope decision was a significant factor in adoption success.
 
 **Typical profile.** 18–36 months, single-digit millions for a mid-sized hospital.
+
+
+
+
+
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&entry.1767247133=Migration+Guide&entry.670899847=St%20Aidan%27s%20General%20Hospital%20-%20Targeted%20system%20migration%2C%20full%20data%20conversion" class="button primary">Provide Feedback</a>

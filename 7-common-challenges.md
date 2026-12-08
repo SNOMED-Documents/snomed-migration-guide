@@ -27,3 +27,10 @@ For large-volume mapping projects, an AI-assisted mapping tool that learns from 
 Clinical teams that do not understand what has changed, do not trust the converted data, or find new workflows slower than what they replaced will work around the system. Adoption failure undermines clinical value even when the technical migration is correct.
 
 Senior clinicians with the deepest investment in existing workflows are often the most resistant to change. Involving them early in decisions about which workflows use primary terminology and which retain reference terminology - and giving them genuine influence over those decisions - reduces resistance and improves the quality of the final implementation.
+
+
+
+
+
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&entry.1767247133=Migration+Guide&entry.670899847=Common%20Challenges" class="button primary">Provide Feedback</a>

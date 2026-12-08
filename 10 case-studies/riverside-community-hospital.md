@@ -11,3 +11,10 @@
 **Outcomes at 18 months.** Allergy data converted to SNOMED CT. Drug-allergy alerts firing correctly for the first time in years. Allergy data shared with regional partners in a standards-compliant format. A plan for Year 2 - extending to medications and active diagnoses - approved by the executive sponsor.
 
 **Lessons.** A contained first phase with a concrete clinical benefit (correcting a known alert failure) built organisational confidence and secured funding for subsequent phases. Choosing a data type where the business case was patient-safety-driven, not just compliance-driven, made approval straightforward.
+
+
+
+
+
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&entry.1767247133=Migration+Guide&entry.670899847=Riverside%20Community%20Hospital%20-%20Starter%20migration%2C%20allergy%20data" class="button primary">Provide Feedback</a>

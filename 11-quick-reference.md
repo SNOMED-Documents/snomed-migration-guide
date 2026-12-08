@@ -49,3 +49,10 @@
 ---
 
 *This guide draws on the SNOMED International Migrating to SNOMED CT learning module, the SNOMED CT Beyond FHIR companion guidance, the Minimum Viable Migration guidance, and the System and Data Migration companion document. The case studies in the [Case Studies](<10 case-studies/README.md>) section are composite organisations based on observed migration patterns and do not represent individual organisations. For terminology authoring and content management guidance, see SNOMED International's editorial documentation. For EHR procurement guidance, see the EHR Requirements for Procurement Support document.*
+
+
+
+
+
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&entry.1767247133=Migration+Guide&entry.670899847=Quick%20Reference" class="button primary">Provide Feedback</a>

@@ -9,3 +9,10 @@
   **Outcomes.** Standards-based exchange enabled with partner organisations in the region. SNOMED CT-coded data available for population health analytics for the first time. Regulatory conformance achieved ahead of deadline. Zero go-live incidents attributable to the migration.
 
   **Lessons.** Deploying reference terminology uniformly across a mixed-EHR environment requires strong governance of the binding tables - particularly ensuring that the same clinical concept is bound to the same SNOMED CT concept across different EHR products. Inconsistency in binding is the most common source of cross-system analytics errors in large reference-terminology deployments.
+
+
+
+
+
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScTmbZIf0UEQwYDkY27EEWBkaiYkHSbR0_9DmFrMLXoQLyL7Q/viewform?usp=pp_url&entry.1767247133=Migration+Guide&entry.670899847=Central%20Regional%20Health%20Board%20-%20Reference%20terminology%20at%20scale" class="button primary">Provide Feedback</a>
