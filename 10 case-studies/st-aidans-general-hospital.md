@@ -1,4 +1,4 @@
-# St Aidan's General Hospital - Partial system migration, full data conversion
+# St Aidan's General Hospital - Targeted system migration, full data conversion
 
 **Organisation.** A 500-bed community hospital with an existing EHR approximately ten years old. Clinical team competent and digitally capable, but resistant to wholesale workflow disruption. The organisation wanted primary terminology for the workflows where clinical granularity mattered most.
 
@@ -6,7 +6,7 @@
 
 **Terminology strategy.** Mixed: primary for problem list and allergies; reference for all other workflows.
 
-**System and data migration.** Partial system migration (two workflows) and full data migration.
+**System and data migration.** Targeted system migration (two workflows) and full data migration.
 
 **Outcomes.** Clinical granularity significantly improved on problem lists and allergy capture. Decision support quality improvement measurable within three months (drug-allergy alert accuracy increased by 23% relative to the pre-migration baseline). Half-day retraining per clinician compared to several days for a full system migration.
 

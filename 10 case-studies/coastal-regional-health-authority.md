@@ -5,7 +5,7 @@
 **Approach.** An explicit phased hybrid, structured as a programme rather than a project.
 
 - **Year 1:** Full data migration, system unchanged across all 25 organisations. Regional terminology server established. Legacy records SNOMED CT-coded. Regulatory conformance achieved. Clinicians see nothing change.
-- **Year 2:** Partial system migration - new SNOMED CT primary-terminology interfaces for problem lists and allergy capture across the authority. Full clinical training programme delivered to all sites.
+- **Year 2:** Targeted system migration - new SNOMED CT primary-terminology interfaces for problem lists and allergy capture across the authority. Full clinical training programme delivered to all sites.
 - **Year 3:** Expanded system migration. New interfaces for prescribing and results review in the organisations where clinical teams were ready. Others continue at reference terminology.
 - **Year 4 and ongoing:** Continuous optimisation. Progressive shift of additional workflows from reference to primary terminology as clinicians build confidence and vendors deliver new features.
 

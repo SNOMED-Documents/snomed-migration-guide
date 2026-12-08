@@ -25,7 +25,7 @@
 | Pattern | System changes | Data changes | Typical context | Timeline | Indicative cost |
 |---|---|---|---|---|---|
 | Full modernisation | All workflows | Full conversion | Greenfield or rip-and-replace | 2–6 years | Tens of millions |
-| Partial system + full data | Targeted workflows | Full conversion | Established hospitals, partial change | 18–36 months | Single-digit millions |
+| Targeted system + full data | Targeted workflows | Full conversion | Established hospitals, partial change | 18–36 months | Single-digit millions |
 | Minimum viable / behind-the-scenes | None | Full conversion | Regulatory deadline, no disruption | 6–12 months | Low six figures |
 | Phased hybrid | Phased by year | Phased by year | Regional programmes, multiple providers | 3–5 years | Tens of millions, spread across budgets |
 
