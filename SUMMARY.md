@@ -39,3 +39,4 @@
   * [Kimberley Primary Care Group](<10 case-studies/kimberley-primary-care-group.md>)
   * [Coastal Regional Health Authority](<10 case-studies/coastal-regional-health-authority.md>)
 * [Quick Reference](11-quick-reference.md)
+* [Videos](appendices/videos.md)
