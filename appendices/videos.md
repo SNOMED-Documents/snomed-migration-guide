@@ -4,7 +4,7 @@ This playlist brings together all videos on Migrating To SNOMED CT from the SNOM
 
 Open playlist on YouTube:
 
-👉 [Click here to view the full playlist on YouTube](https://youtube.com/playlist?list=PLyEMmgWz-ul1QYYWaMgI5PLq4sytUbewy\&si=B1mcV6cph43M2oZs)
+👉 [Click here to view the full playlist on YouTube](https://youtube.com/playlist?list=PLDhcQ5inMKVg\&si=xiGTvilkqh4tbjaR)
 
 {% hint style="info" %}
 If you would like the full e-learning experience, you can enroll in the [SNOMED CT Implementation Course](https://elearning.ihtsdotools.org/course/section.php?id=239), which is self-paced and allows you to mix and match topics of interest. The course is free for participants from SNOMED International Member countries.
